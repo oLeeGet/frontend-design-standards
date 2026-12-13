@@ -25,7 +25,7 @@
 
 Hermes：把 `SKILL.md` 放進 `~/.hermes/skills/creative/frontend-design-standards/`（含 `references/`）。
 
-Claude Code：`git clone <this-repo> ~/.claude/skills/frontend-design-standards`
+Claude Code：`git clone https://github.com/oLeeGet/frontend-design-standards.git ~/.claude/skills/frontend-design-standards`
 
 Codex / Cursor / Antigravity / Gemini CLI：同上，放進對應的 skills 目錄，或在專案 `AGENTS.md` 內引用 `SKILL.md`。
 
